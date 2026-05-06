@@ -1,0 +1,36 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --radius-xl: 32px;
+  --radius-2xl: 48px;
+}
+
+:root {
+  --bg-soft: #fdfcf9;
+  --accent-primary: #ff8c42;
+  --accent-secondary: #ff3c38;
+  --accent-tertiary: #a23b72;
+  --accent-quaternary: #2d3142;
+  --card-shadow: 0 8px 30px rgba(0, 0, 0, 0.04);
+}
+
+body {
+  background-color: var(--bg-soft);
+  color: var(--accent-quaternary);
+  font-feature-settings: "ss01", "ss02", "cv01", "cv02";
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Sensory-friendly focus states */
+:focus-visible {
+  outline: 4px solid var(--accent-primary);
+  outline-offset: 4px;
+}
+
+/* Prevent accidental text selection for kids tapping the screen */
+.touch-card {
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+}

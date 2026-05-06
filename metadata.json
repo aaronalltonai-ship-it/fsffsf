@@ -1,0 +1,12 @@
+{
+  "name": "Remix: VisualBridge",
+  "description": "An AI-powered communication bridge for non-verbal children, turning speech into pictures and providing a customizable AAC board.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "AI Image Generation",
+    "Text-to-Speech",
+    "Speech-to-Text"
+  ]
+}
